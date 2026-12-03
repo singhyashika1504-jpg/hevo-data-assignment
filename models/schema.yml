@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: customers
+    description: Customer-level order and payment summary.
+
+    columns:
+      - name: customer_id
+        description: Unique identifier for each customer.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: first_name
+        description: Customer first name.
+        data_tests:
+          - not_null
+
+      - name: last_name
+        description: Customer last name.
+        data_tests:
+          - not_null
+
+      - name: first_order
+        description: Date of the earliest order.
+
+      - name: most_recent_order
+        description: Date of the latest order.
+
+      - name: number_of_orders
+        description: Total number of unique orders.
+        data_tests:
+          - not_null
+
+      - name: customer_lifetime_value
+        description: Total payment amount for the customer.
+        data_tests:
+          - not_null
