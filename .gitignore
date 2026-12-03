@@ -1,0 +1,32 @@
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Python environment
+dbt-env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials and configuration
+profiles.yml
+.env
+.env.*
+*.env
+*.pem
+*.p8
+*.key
+*.pub
+*.der
+*.password
+*password*
+*secret*
+
+# Source data
+data/
+*.csv
+
+# macOS files
+.DS_Store
